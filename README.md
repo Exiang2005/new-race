@@ -22,3 +22,20 @@ source devel/setup.bash
 将model文件夹放到.gazebo文件夹下面
 <img width="2340" height="1162" alt="cc117fb81a5cd88c1237567fe93f4cbd" src="https://github.com/user-attachments/assets/4af13063-dd28-4330-ad80-6e64fafb56fc" />
 
+## 环境运行
+
+### 【1】启动仿真环境
+
+```
+roslaunch gazebo_pkg race.launch
+```
+
+### 【2】随机生成三个识别板
+
+```
+cd gazebo_test_ws/src/gazebo_pkg/script
+python3 random_model_for_room.py
+```
+
+请注意不要修改random_model_for_room.py中的内容！！在测评时，我会重新上传这个文件以防止部分同学通过修改随机生成识别板的文件来偷懒。
+
